@@ -1,0 +1,123 @@
+/* Основные настройки страницы */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #071426;
+    color: #e2eaf6;
+}
+
+/* Общий блок */
+
+.content {
+    display: flex;
+    margin: 30px;
+}
+
+/* Левая карточка */
+
+.content-left {
+    width: 65%;
+    background: #122945;
+    color: #e2eaf6;
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid #29486d;
+    border-radius: 10px;
+}
+
+/* Правая карточка */
+
+.content-right {
+    width: 35%;
+    background: #17385e;
+    color: #e2eaf6;
+    margin: 10px;
+    padding: 20px;
+    border: 1px solid #29486d;
+    border-radius: 10px;
+}
+
+/* Заголовки */
+
+h1 {
+    color: #eaf4ff;
+}
+
+h2 {
+    color: #69aaff;
+}
+
+/* Списки */
+
+.styled-list {
+    margin: 10px;
+    padding: 10px;
+}
+
+.styled-list li {
+    margin: 8px;
+}
+
+/* Цитата */
+
+blockquote {
+    background: #09182b;
+    color: #d9eaff;
+    padding: 15px;
+    margin: 10px;
+    border-left: 4px solid #69aaff;
+}
+
+/* Ссылка */
+
+.button-link {
+    background: #69aaff;
+    color: #071426;
+    padding: 10px;
+    border: 1px solid #3478c7;
+    border-radius: 8px;
+}
+
+/* Изображение */
+
+.scooby-image {
+    width: 100%;
+    border: 2px solid #29486d;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+/* Верхняя часть страницы */
+
+.header {
+    background: #122945;
+    color: #eaf4ff;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #69aaff;
+}
+
+.header h1 {
+    color: #69aaff;
+    margin: 10px;
+}
+
+.header p {
+    margin: 10px;
+}
+
+/* Нижняя часть страницы */
+
+.footer {
+    background: #122945;
+    color: #e2eaf6;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-top: 2px solid #69aaff;
+}
+
+.footer p {
+    margin: 5px;
+}
